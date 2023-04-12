@@ -1,7 +1,7 @@
-1. [Installation requirements](https://github.com/M-iguel/CM/wiki/Getting-Started#installation)
-1. [Setup Environment](https://github.com/M-iguel/CM/wiki/Getting-Started#environment)
-1. [Downloading Sequences](https://github.com/M-iguel/CM/wiki/Getting-Started#seqs)
-1. [Editing Configuration File](https://github.com/M-iguel/CM/wiki/Getting-Started#config)
+1. [Installation requirements](https://github.com/M-iguel/CM/wiki/Getting-Started#installation-requirements)
+1. [Setup Environment](https://github.com/M-iguel/CM/wiki/Getting-Started#setup-environment)
+1. [Downloading Sequences](https://github.com/M-iguel/CM/wiki/Getting-Started#downloading-sequences)
+1. [Editing Configuration File](https://github.com/M-iguel/CM/wiki/Getting-Started#editing-configuiration-file)
 
 
 
