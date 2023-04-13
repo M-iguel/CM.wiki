@@ -13,7 +13,7 @@
 ...
 
 ## **How Does ContextMirror work?**  
-<div style="text-align: justify">
+
 The ContextMirror method is depicted in the following figure. The 3-step pipeline starts with the calculation of an initial coevolutionary network containing the tree similarities of every protein pair in the input file. Second, an optimized measure of coevolution between each pair of proteins is obtained by comparing their patterns of coevolution with all of the other proteins. Finally,  the influence of third proteins on the coevolution of a given pair is evaluated.
 <p align="center">
 <img src='https://user-images.githubusercontent.com/73526976/231697200-54662c91-a07d-4ca3-9ed1-8fe1286f9d7c.jpg' width='678' height='550' >
@@ -49,4 +49,3 @@ To separate specific from general coevolution, the partial correlation coefficie
 $$ \rho_{AB.N} = {{r'_{AB} - r'_{AN} * r'_{BN}}  \ \over \sqrt{(1-r'_{AN}²)*(1-r'_{BN}²)}} $$
 
 where ρ’AB.N is the partial correlation between the coevolutionary profiles of proteins A and B with  a constant coevolutionary profile of protein N, and r’AB, r’AN, and r’BN are the Pearson’s correlations between the coevolutionary profiles of proteins A and B, A and N, and B and N, respectively. In this step, only partial correlation with a p-value smaller or equal to 10-6 were considered significant. 
-</div>
